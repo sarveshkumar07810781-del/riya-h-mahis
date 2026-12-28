@@ -71,6 +71,7 @@ export function Footer() {
         {/* Quiet Copyright Bar */}
         <div className="mt-8 flex flex-col items-start justify-between gap-3 text-xs text-[#FAF7F0]/55 sm:flex-row sm:items-center">
           <p>© 2026 Avenue Star Realty. All rights reserved.</p>
+          <p>Designed by Prince Kumar</p>
           <p>Commercial &amp; Luxury Real Estate Advisory · Building Tomorrow, Today</p>
         </div>
       </div>
