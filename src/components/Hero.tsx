@@ -28,12 +28,12 @@ export function Hero() {
             </h1>
 
             <p className="mt-6 max-w-xl text-base leading-relaxed font-normal tracking-[0.01em] text-[#FAF7F0]/82 sm:text-lg">
-              Trusted Advisory across Gurgaon, Mumbai, Dubai &amp; Faridabad
+              Building Tomorrow, Today • Bahadurgarh &amp; NCR Commercial &amp; Luxury Spaces
             </p>
 
             <div className="mt-9 flex flex-wrap items-center gap-5">
               <a
-                href="tel:+919211995926"
+                href="tel:+919127655555"
                 className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2.5 whitespace-nowrap bg-[#168A4A] px-6 py-3.5 text-xs font-semibold tracking-[0.12em] text-white uppercase transition-colors duration-200 hover:bg-[#12733D] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#E3CC98]"
               >
                 <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -56,8 +56,8 @@ export function Hero() {
               <ResilientImage
                 src={HERO_IMAGE.src}
                 alt={HERO_IMAGE.alt}
-                fallbackTitle="Riya H Masih"
-                fallbackSubtitle="Private Real Estate Advisory"
+                fallbackTitle="Avenue Star Realty"
+                fallbackSubtitle="Building Tomorrow, Today"
                 className="aspect-[16/9] h-full w-full object-cover lg:aspect-auto lg:h-full"
               />
               <div
@@ -78,7 +78,7 @@ export function Hero() {
               4 Prime Corridors
             </p>
             <p className="mt-1 text-sm text-[#FAF7F0]/72">
-              Gurgaon, Mumbai, Dubai &amp; Faridabad
+              Bahadurgarh, Gurgaon, Dwarka Exp. &amp; Faridabad
             </p>
           </div>
 
@@ -87,7 +87,7 @@ export function Hero() {
               02 · Legal Diligence
             </p>
             <p className="mt-2 font-display text-2xl font-semibold text-[#FAF7F0] tabular-nums">
-              RERA &amp; DLD Vetted
+              RERA Vetted
             </p>
             <p className="mt-1 text-sm text-[#FAF7F0]/72">
               Verified titles, escrow &amp; developer track records
@@ -96,13 +96,13 @@ export function Hero() {
 
           <div className="border-b border-[#C8A96A]/15 py-4 sm:border-r sm:pr-6 lg:border-b-0 lg:px-6">
             <p className="text-xs font-medium tracking-[0.14em] text-[#C8A96A] uppercase">
-              03 · Global Indian Desk
+              03 · Commercial &amp; Luxury
             </p>
             <p className="mt-2 font-display text-2xl font-semibold text-[#FAF7F0] tabular-nums">
-              NRI &amp; Golden Visa
+              Retail &amp; Studios
             </p>
             <p className="mt-1 text-sm text-[#FAF7F0]/72">
-              Seamless NRE/NRO &amp; UAE residency structuring
+              Harmony Heights shops, serviced studios &amp; homes
             </p>
           </div>
 

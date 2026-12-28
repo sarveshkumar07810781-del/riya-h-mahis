@@ -28,7 +28,7 @@ export function MarketDossierModal({
   if (!market) return null;
 
   const whatsappUrl = buildWhatsAppUrl(
-    `Hello Riya, I would like to explore curated luxury properties in ${market.city}.`
+    `Hello Avenue Star Realty, I would like to explore curated properties in ${market.city}.`
   );
 
   return (
@@ -115,7 +115,7 @@ export function MarketDossierModal({
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
             <button
               type="button"
-              onClick={() => onConsultForMarket(market.city)}
+              onClick={() => onConsultForMarket(market.formValue ?? market.city)}
               className="min-h-[44px] flex-1 cursor-pointer bg-[#07211A] px-6 py-3 text-center text-xs font-semibold tracking-[0.14em] text-[#FAF7F0] uppercase transition-colors hover:bg-[#11382C] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#8C6D32]"
             >
               Book Consultation for {market.city}

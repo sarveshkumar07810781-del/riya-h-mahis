@@ -10,7 +10,9 @@ import { ADVISORY_SERVICES, PrimeMarket } from './data/advisoryData';
 
 export default function App() {
   const [activeMarketModal, setActiveMarketModal] = useState<PrimeMarket | null>(null);
-  const [selectedMarket, setSelectedMarket] = useState<string>('Gurgaon');
+  const [selectedMarket, setSelectedMarket] = useState<string>(
+    'Bahadurgarh (Sector 37, HL City)'
+  );
   const [selectedService, setSelectedService] = useState<string>(
     ADVISORY_SERVICES[0].title
   );

@@ -10,13 +10,13 @@ export function Footer() {
           {/* Brand Column */}
           <div className="md:col-span-5">
             <p className="font-display text-2xl font-semibold tracking-[0.18em] text-[#FAF7F0]">
-              RIYA H MASIH
+              AVENUE STAR REALTY
             </p>
             <p className="mt-2 text-xs font-medium tracking-[0.16em] text-[#C8A96A] uppercase">
-              Luxury Real Estate &amp; Investment Advisory
+              Building Tomorrow, Today
             </p>
             <p className="mt-4 text-sm font-medium tracking-[0.06em] text-[#FAF7F0]/85">
-              Gurgaon • Mumbai • Dubai • Faridabad
+              Bahadurgarh • Gurgaon • Dwarka Expressway • Faridabad
             </p>
           </div>
 
@@ -34,8 +34,8 @@ export function Footer() {
             <a href="#advisory" className="transition-colors hover:text-[#E3CC98]">
               Advisory Services
             </a>
-            <a href="#why-riya" className="transition-colors hover:text-[#E3CC98]">
-              Why Invest With Riya
+            <a href="#why-us" className="transition-colors hover:text-[#E3CC98]">
+              Why Invest With Avenue Star Realty
             </a>
             <a href="#consultation" className="transition-colors hover:text-[#E3CC98]">
               Private Consultation
@@ -49,7 +49,7 @@ export function Footer() {
             </p>
             <div className="mt-3 space-y-3">
               <a
-                href="tel:+919211995926"
+                href="tel:+919127655555"
                 className="inline-flex min-h-[44px] items-center gap-2.5 text-lg font-semibold tracking-wide text-[#FAF7F0] tabular-nums transition-colors hover:text-[#E3CC98]"
               >
                 <Phone className="h-4 w-4 shrink-0 text-[#C8A96A]" aria-hidden="true" />
@@ -57,7 +57,7 @@ export function Footer() {
               </a>
               <div>
                 <a
-                  href="tel:+919211995926"
+                  href="tel:+919127655555"
                   className="inline-flex min-h-[44px] items-center gap-2 border border-[#168A4A] bg-[#168A4A]/20 px-4 py-2 text-xs font-semibold tracking-[0.12em] text-[#FAF7F0] uppercase transition-colors hover:bg-[#168A4A]"
                 >
                   <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
@@ -70,8 +70,8 @@ export function Footer() {
 
         {/* Quiet Copyright Bar */}
         <div className="mt-8 flex flex-col items-start justify-between gap-3 text-xs text-[#FAF7F0]/55 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Riya H Masih. All rights reserved.</p>
-          <p>Residential &amp; Cross-Border Real Estate Advisory · By Private Appointment</p>
+          <p>© 2026 Avenue Star Realty. All rights reserved.</p>
+          <p>Commercial &amp; Luxury Real Estate Advisory · Building Tomorrow, Today</p>
         </div>
       </div>
     </footer>

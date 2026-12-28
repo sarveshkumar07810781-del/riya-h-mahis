@@ -23,7 +23,7 @@ export function Navbar({ onBookConsultation }: NavbarProps) {
         <a
           href="#top"
           className="flex shrink-0 items-center gap-3 whitespace-nowrap text-[#FAF7F0] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96A]"
-          aria-label="Riya H Masih Home"
+          aria-label="Avenue Star Realty Home"
         >
           <svg
             width="32"
@@ -61,11 +61,11 @@ export function Navbar({ onBookConsultation }: NavbarProps) {
               fontWeight="600"
               letterSpacing="1.2"
             >
-              RHM
+              ASR
             </text>
           </svg>
           <span className="font-display text-lg font-semibold tracking-[0.18em] text-[#FAF7F0] sm:text-xl">
-            RIYA H MASIH
+            AVENUE STAR REALTY
           </span>
         </a>
 
@@ -87,10 +87,10 @@ export function Navbar({ onBookConsultation }: NavbarProps) {
             Advisory
           </a>
           <a
-            href="#why-riya"
+            href="#why-us"
             className="shrink-0 whitespace-nowrap text-xs font-medium tracking-[0.12em] text-[#FAF7F0]/80 uppercase transition-colors duration-200 hover:text-[#E3CC98] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#C8A96A]"
           >
-            Why Riya
+            Why Us
           </a>
           <a
             href="#consultation"
@@ -142,10 +142,10 @@ export function Navbar({ onBookConsultation }: NavbarProps) {
             </button>
             <button
               type="button"
-              onClick={() => handleNavClick('why-riya')}
+              onClick={() => handleNavClick('why-us')}
               className="min-h-[44px] cursor-pointer border-b border-[#C8A96A]/15 text-left text-sm font-medium tracking-[0.12em] text-[#FAF7F0] uppercase transition-colors hover:text-[#E3CC98]"
             >
-              Why Invest With Riya
+              Why Invest With Avenue Star Realty
             </button>
             <button
               type="button"

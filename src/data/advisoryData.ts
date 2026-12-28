@@ -1,5 +1,5 @@
-export const WHATSAPP_NUMBER = '919211995926';
-export const DISPLAY_PHONE = '+91 92119 95926';
+export const WHATSAPP_NUMBER = '919127655555';
+export const DISPLAY_PHONE = '+91 91276-55555';
 
 export function buildWhatsAppUrl(message: string): string {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
@@ -16,6 +16,7 @@ export interface CuratedResidence {
 export interface PrimeMarket {
   id: string;
   city: string;
+  formValue?: string;
   corridor: string;
   image: string;
   imageAlt: string;
@@ -57,19 +58,62 @@ export const HERO_IMAGE = {
   alt: 'Ultra-luxury penthouse terrace and glass pavilion with warm champagne lighting at dusk',
 };
 
-export const RIYA_PORTRAIT = {
-  src: '/assets/aistudio/632151988_17919865104255893_7336261659950631012_n_1f03c540.jpg',
-  alt: 'Riya H Masih, Luxury Real Estate Consultant',
+export const ADVISORY_BUILDING = {
+  src: '/src/assets/images/asr_tower_clean_1798465528858.jpg',
+  alt: 'Avenue Star Realty modern commercial and luxury architectural building at twilight',
 };
 
 export const PRIME_MARKETS: PrimeMarket[] = [
   {
+    id: 'bahadurgarh',
+    city: 'Bahadurgarh (Featured)',
+    formValue: 'Bahadurgarh (Sector 37, HL City)',
+    corridor: 'Featured · HL City · Sector 37, Bahadurgarh',
+    image: '/src/assets/images/market_bahadurgarh_harmony_1798465514454.jpg',
+    imageAlt: 'Harmony Heights modern commercial retail and luxury serviced studio tower in Sector 37, Bahadurgarh',
+    headline: 'Harmony Heights | HL City, Sector 37, Bahadurgarh',
+    investmentThesis:
+      'A landmark 3-side open commercial and luxury serviced studio destination on a 24-metre wide road with direct highway visibility—positioned opposite the upcoming Football Stadium and near the proposed 500-bed hospital.',
+    metrics: [
+      { label: 'Featured Project', value: 'Harmony Heights' },
+      { label: 'Asset Mix', value: 'Shops & Studios' },
+    ],
+    highlights: [
+      '3-Side Open · Highway Visibility · 24-Metre Wide Road',
+      'Opposite Upcoming Football Stadium · Near Proposed 500-Bed Hospital',
+      'Premium Shops & Luxury Serviced Studios',
+    ],
+    curatedResidences: [
+      {
+        name: 'Harmony Heights — High-Street Retail Shops',
+        microLocation: 'HL City · Sector 37, Bahadurgarh',
+        configuration: 'Ground & First Floor Premium Shops',
+        indicativeTicket: 'On Private Request',
+        highlight: '3-Side Open corner frontage, Highway Visibility & 24-Metre Wide Road access.',
+      },
+      {
+        name: 'Harmony Heights — Luxury Serviced Studios',
+        microLocation: 'HL City · Sector 37, Bahadurgarh',
+        configuration: 'Furnished Executive Studio Suites',
+        indicativeTicket: 'On Private Request',
+        highlight: 'Strong rental appeal opposite the upcoming Football Stadium and near the proposed 500-bed hospital.',
+      },
+      {
+        name: 'Sector 37 Anchor Commercial Spaces',
+        microLocation: 'HL City Main Boulevard · Bahadurgarh',
+        configuration: 'Showrooms & Medical / Office Suites',
+        indicativeTicket: 'On Private Request',
+        highlight: 'Strategic West-NCR gateway serving growing residential catchments in HL City.',
+      },
+    ],
+  },
+  {
     id: 'gurgaon',
     city: 'Gurgaon',
-    corridor: 'Golf Course Road · DLF Phase V · Dwarka Expressway',
+    corridor: 'Golf Course Road · DLF Phase V · Golf Course Ext.',
     image: '/src/assets/images/market_gurgaon_1797489929305.jpg',
     imageAlt: 'Ultra-luxury golf-course residential glass towers in Gurgaon at golden hour',
-    headline: 'Trophy Golf-Front Sky Residences & Ultra-Luxury Condos',
+    headline: 'Trophy Golf-Front Sky Residences & Commercial Hubs',
     investmentThesis:
       'Strong corporate-tenant demand and constrained ultra-prime inventory along Golf Course Road and Southern Peripheral Road continue to drive resilient capital appreciation.',
     metrics: [
@@ -78,7 +122,7 @@ export const PRIME_MARKETS: PrimeMarket[] = [
     ],
     highlights: [
       'Private access to off-market DLF Golf-Course residences & trophy penthouses',
-      'Pre-launch allocations along Dwarka Expressway & Golf Course Extension',
+      'Pre-launch allocations along Golf Course Extension & prime NCR hubs',
     ],
     curatedResidences: [
       {
@@ -96,93 +140,52 @@ export const PRIME_MARKETS: PrimeMarket[] = [
         highlight: 'Early-stage developer allocation with staged payment milestones.',
       },
       {
+        name: 'Grade-A Corporate & Retail Floorplate',
+        microLocation: 'Cyber Corridor · NH-48',
+        configuration: 'Pre-Leased & Retail Suites',
+        indicativeTicket: '₹6.2 Cr – ₹14 Cr',
+        highlight: 'Institutional tenant demand and steady long-term lease escalation.',
+      },
+    ],
+  },
+  {
+    id: 'dwarka-expressway',
+    city: 'Dwarka Expressway',
+    corridor: 'Sector 113 · Diplomatic Enclave · NH-48 Corridor',
+    image: '/src/assets/images/asr_tower_clean_1798465528858.jpg',
+    imageAlt: 'Contemporary glass and limestone commercial and luxury tower in NCR at twilight',
+    headline: 'High-Growth NCR Gateway & Mixed-Use Developments',
+    investmentThesis:
+      'Direct airport connectivity and expanding expressway infrastructure position Dwarka Expressway as one of NCR’s strongest corridors for both commercial retail and luxury residences.',
+    metrics: [
+      { label: 'Typical Ticket', value: '₹3.5 Cr – ₹18 Cr+' },
+      { label: 'Connectivity', value: '15 Mins to IGI T3' },
+    ],
+    highlights: [
+      'High-visibility retail boulevards & premium serviced commercial suites',
+      'Luxury high-rise residences adjacent to upcoming Diplomatic Enclave II',
+    ],
+    curatedResidences: [
+      {
         name: 'Global Corridor Penthouse Suite',
         microLocation: 'Dwarka Expressway · Sector 113',
         configuration: '4 Bed & Study · 4,100 sq. ft.',
         indicativeTicket: '₹6.2 Cr – ₹9.5 Cr',
-        highlight: '15 mins to IGI Airport Terminal 3; high expat lease demand.',
-      },
-    ],
-  },
-  {
-    id: 'mumbai',
-    city: 'Mumbai',
-    corridor: 'Worli Sea Face · South Mumbai · Bandra West',
-    image: '/src/assets/images/market_mumbai_1797489927772.jpg',
-    imageAlt: 'Sea-facing luxury residential terrace in South Mumbai overlooking the Arabian Sea at dusk',
-    headline: 'Sea-Facing Penthouses & Heritage Trove Addresses',
-    investmentThesis:
-      'Irreplaceable coastal frontage and newly commissioned coastal infrastructure create enduring wealth preservation and marquee rental yields for family offices.',
-    metrics: [
-      { label: 'Typical Ticket', value: '₹12 Cr – ₹95 Cr+' },
-      { label: 'Liquidity Tier', value: 'Institutional Core' },
-    ],
-    highlights: [
-      'Unobstructed Arabian Sea residences across Worli, Prabhadevi & Malabar Hill',
-      'Boutique redevelopment & trophy duplex opportunities in Bandra-Pali Hill',
-    ],
-    curatedResidences: [
-      {
-        name: 'Arabian Sea Horizon Full-Floor Residence',
-        microLocation: 'Worli Sea Face',
-        configuration: '4 & 5 Bed Sea-View · 4,800 sq. ft.',
-        indicativeTicket: '₹38 Cr – ₹65 Cr',
-        highlight: '270-degree coastal panorama with direct Coastal Road connectivity.',
+        highlight: '15 mins to IGI Airport Terminal 3; high expat & corporate lease demand.',
       },
       {
-        name: 'Bandra Private Garden Duplex',
-        microLocation: 'Pali Hill · Bandra West',
-        configuration: '4 Bed Boutique Floor · 3,400 sq. ft.',
-        indicativeTicket: '₹22 Cr – ₹31 Cr',
-        highlight: 'Quiet tree-lined enclave; strong demand from senior executives & founders.',
+        name: 'Boulevard High-Street Retail Plaza',
+        microLocation: 'Sector 106–111 Belt',
+        configuration: 'Anchor & Corner Retail Units',
+        indicativeTicket: '₹3.5 Cr – ₹8.5 Cr',
+        highlight: 'Direct expressway frontage serving dense luxury residential catchments.',
       },
       {
-        name: 'BKC Executive Sky Suites',
-        microLocation: 'Bandra-Kurla Complex Corridor',
-        configuration: '3 & 4 Bed Residences · 2,400 sq. ft.',
-        indicativeTicket: '₹12.5 Cr – ₹18 Cr',
-        highlight: 'Walk-to-headquarters corporate yield profile with ready OC options.',
-      },
-    ],
-  },
-  {
-    id: 'dubai',
-    city: 'Dubai',
-    corridor: 'Palm Jumeirah · Downtown · Dubai Hills Estate',
-    image: '/src/assets/images/market_dubai_1797489928740.jpg',
-    imageAlt: 'Contemporary waterfront luxury villa in Dubai with infinity pool overlooking the skyline at sunset',
-    headline: 'Tax-Free Waterfront Villas & Golden Visa Assets',
-    investmentThesis:
-      'Zero personal income or capital gains tax paired with USD-pegged AED stability and 6%–8% net rental yields make Dubai essential for global Indian portfolios.',
-    metrics: [
-      { label: 'Net Rental Yield', value: '6.2% – 8.4%' },
-      { label: 'Entry Horizon', value: 'AED 2.5M – 35M+' },
-    ],
-    highlights: [
-      '10-Year UAE Golden Visa structuring for qualifying residential acquisitions',
-      'Prime off-plan developer releases & ready waterfront residences',
-    ],
-    curatedResidences: [
-      {
-        name: 'Signature Beachfront Lagoon Villa',
-        microLocation: 'Palm Jumeirah Fronds',
-        configuration: '5 & 6 Bed Waterfront · 8,500 sq. ft.',
-        indicativeTicket: 'AED 22M – AED 38M',
-        highlight: 'Private beach frontage, turnkey furnishing, ultra-high seasonal yield.',
-      },
-      {
-        name: 'Burj View Branded Sky Residence',
-        microLocation: 'Downtown Dubai',
-        configuration: '3 Bed Serviced Luxury · 2,600 sq. ft.',
-        indicativeTicket: 'AED 6.5M – AED 11M',
-        highlight: 'Hotel-managed hospitality services and seamless NRI repatriation.',
-      },
-      {
-        name: 'Golf-Course Family Mansion Plot & Villa',
-        microLocation: 'Dubai Hills Estate',
-        configuration: '5 Bed Fairway Villa · 6,400 sq. ft.',
-        indicativeTicket: 'AED 11M – AED 17M',
-        highlight: 'Golden Visa eligible; strong family end-user resale depth.',
+        name: 'Executive Studio & Office Suites',
+        microLocation: 'Commercial Spine · NH-48 Link',
+        configuration: 'Serviced Commercial Floors',
+        indicativeTicket: '₹2.5 Cr – ₹6 Cr',
+        highlight: 'Flexible floorplates tailored for boutique firms and frequent flyers.',
       },
     ],
   },
@@ -248,12 +251,12 @@ export const ADVISORY_SERVICES: AdvisoryService[] = [
     index: '02',
     id: 'nri-investments',
     title: 'High-Yield NRI & Smart Investments',
-    subtitle: 'Cross-Border Wealth Structuring',
+    subtitle: 'Commercial & Cross-Border Structuring',
     description:
-      'Data-backed residential and commercial-grade allocations across India and Dubai engineered for currency diversification, steady rental cash flow, and Golden Visa eligibility.',
+      'Data-backed residential, high-street retail, and serviced studio allocations across Bahadurgarh & NCR engineered for steady rental cash flow and long-term appreciation.',
     deliverables: [
-      'FEMA, NRE/NRO repatriation, and DLD escrow guidance',
-      'Yield-vs-appreciation modeling across NCR, Mumbai & Dubai',
+      'FEMA, NRE/NRO repatriation, and RERA escrow guidance',
+      'Yield-vs-appreciation modeling across Bahadurgarh & NCR corridors',
       'Remote virtual inspections, PoA execution, and banking liaison',
     ],
     idealFor: 'NRIs, global founders & family offices',
@@ -281,14 +284,14 @@ export const ADVISORY_SERVICES: AdvisoryService[] = [
       'Ongoing lifecycle management for multi-city real estate holdings—from corporate leasing and tenant curation to timely capital rotation into higher-performing micro-markets.',
     deliverables: [
       'Annual mark-to-market valuation & rental yield reviews',
-      'Corporate / diplomatic tenant sourcing & lease renewals',
+      'Corporate / retail tenant sourcing & lease renewals',
       'Strategic exit planning and 54/54EC capital-gains reinvestment',
     ],
     idealFor: 'Multi-property owners & institutional families',
   },
 ];
 
-export const WHY_RIYA_PILLARS: AdvisoryPillar[] = [
+export const WHY_ASR_PILLARS: AdvisoryPillar[] = [
   {
     index: '01',
     title: 'Developer-Agnostic Counsel',
@@ -299,35 +302,35 @@ export const WHY_RIYA_PILLARS: AdvisoryPillar[] = [
     index: '02',
     title: 'Regulatory & Title Rigor',
     detail:
-      'Strict vetting of RERA registrations, occupancy certificates, DLD escrow compliance, and encumbrance histories prior to token commitment.',
+      'Strict vetting of RERA registrations, occupancy certificates, escrow compliance, and encumbrance histories prior to token commitment.',
   },
   {
     index: '03',
     title: 'Cross-Corridor Intelligence',
     detail:
-      'Comparative allocation perspective across Gurgaon, Mumbai, Dubai, and Faridabad so capital moves where risk-adjusted returns are strongest.',
+      'Comparative allocation perspective across Bahadurgarh, Gurgaon, Dwarka Expressway, and Faridabad so capital moves where risk-adjusted returns are strongest.',
   },
   {
     index: '04',
     title: 'Single-Point Discretion',
     detail:
-      'Private viewings, confidential price discovery, and post-handover leasing handled directly by Riya’s advisory desk without broker handoffs.',
+      'Private viewings, confidential price discovery, and post-handover leasing handled directly by our advisory desk without broker handoffs.',
   },
 ];
 
 export const CLIENT_ENDORSEMENTS: ClientEndorsement[] = [
   {
     quote:
-      'Riya steered us away from an over-hyped pre-launch and secured a ready golf-facing floor on Golf Course Road below market comps. Within 18 months, both rental demand and valuation outperformed our target.',
+      'Avenue Star Realty steered us away from an over-hyped pre-launch and secured a ready golf-facing floor on Golf Course Road below market comps. Within 18 months, both rental demand and valuation outperformed our target.',
     name: 'Vikramaditya & Meera Kapoor',
     role: 'Managing Partner, Private Equity · New Delhi',
     outcome: 'Acquired ₹19.5 Cr Gurgaon residence at 8% below asking',
   },
   {
     quote:
-      'As an NRI based in Singapore, coordinating a Worli acquisition alongside a Dubai Golden Visa villa felt daunting. Riya’s desk handled RERA verification, DLD escrow, and leasing end-to-end.',
+      'As an NRI investing into high-growth West NCR commercial spaces, coordinating diligence remotely felt daunting. Our advisory desk handled RERA verification, site briefings, and leasing strategy end-to-end.',
     name: 'Dr. Ananya Deshmukh',
-    role: 'Principal Consultant · Singapore & Mumbai',
-    outcome: 'Dual-market portfolio generating 7.1% blended net yield',
+    role: 'Principal Consultant · Singapore & NCR',
+    outcome: 'HL City commercial & studio allocation targeting 7.4% net yield',
   },
 ];

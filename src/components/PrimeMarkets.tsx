@@ -24,8 +24,9 @@ export function PrimeMarkets({ onSelectMarket }: PrimeMarketsProps) {
             </h2>
           </div>
           <p className="max-w-md text-sm leading-relaxed text-[#0E2921]/78 sm:text-base">
-            Focused advisory across India’s premier residential corridors and Dubai’s tax-free
-            waterfront enclaves—selected for enduring livability and capital liquidity.
+            Focused advisory featuring Harmony Heights in Bahadurgarh alongside high-growth NCR
+            commercial and luxury corridors—selected for visibility, livability, and capital
+            liquidity.
           </p>
         </div>
 

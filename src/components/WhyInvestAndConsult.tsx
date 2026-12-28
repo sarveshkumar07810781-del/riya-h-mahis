@@ -6,8 +6,8 @@ import {
   CLIENT_ENDORSEMENTS,
   DISPLAY_PHONE,
   PRIME_MARKETS,
-  RIYA_PORTRAIT,
-  WHY_RIYA_PILLARS,
+  ADVISORY_BUILDING,
+  WHY_ASR_PILLARS,
 } from '../data/advisoryData';
 import { ResilientImage } from './ResilientImage';
 
@@ -72,7 +72,7 @@ export function WhyInvestAndConsult({
 
   const buildInquiryMessage = () => {
     const lines = [
-      'Hello Riya, I would like to book a Private Real Estate Consultation.',
+      'Hello Avenue Star Realty, I would like to book a Private Real Estate Consultation.',
       '',
       `Name: ${fullName.trim()}`,
       `Phone: ${phone.trim()}`,
@@ -102,12 +102,12 @@ export function WhyInvestAndConsult({
 
   return (
     <section
-      id="why-riya"
+      id="why-us"
       className="bg-[#07211A] py-20 text-[#FAF7F0] lg:py-28"
     >
       <div className="mx-auto max-w-7xl px-5 sm:px-8">
         <div className="grid grid-cols-1 items-start gap-14 lg:grid-cols-12 lg:gap-12">
-          {/* Left Column: Why Invest With Riya + Quantitative Endorsements */}
+          {/* Left Column: Why Invest With Avenue Star Realty + Quantitative Endorsements */}
           <div className="lg:col-span-6">
             <p className="text-xs font-semibold tracking-[0.2em] text-[#E3CC98] uppercase">
               Advisory Distinction
@@ -116,7 +116,7 @@ export function WhyInvestAndConsult({
               className="mt-3 font-display font-semibold tracking-[-0.01em] text-[#FAF7F0] [text-wrap:balance]"
               style={{ fontSize: 'clamp(2rem, 3.4vw, 3rem)', lineHeight: 1.1 }}
             >
-              Why Invest With Riya
+              Why Invest With Avenue Star Realty
             </h2>
 
             {/* Editorial Advisor Lockup */}
@@ -124,32 +124,32 @@ export function WhyInvestAndConsult({
               <div className="sm:col-span-5">
                 <div className="aspect-[3/4] h-full w-full overflow-hidden border border-[#C8A96A]/30 bg-[#07211A]">
                   <ResilientImage
-                    src={RIYA_PORTRAIT.src}
-                    alt={RIYA_PORTRAIT.alt}
-                    fallbackTitle="Riya H Masih"
-                    fallbackSubtitle="Principal Real Estate Advisor"
-                    className="h-full w-full object-cover object-top"
+                    src={ADVISORY_BUILDING.src}
+                    alt={ADVISORY_BUILDING.alt}
+                    fallbackTitle="Avenue Star Realty"
+                    fallbackSubtitle="Building Tomorrow, Today"
+                    className="h-full w-full object-cover object-center"
                   />
                 </div>
               </div>
               <div className="flex flex-col justify-center sm:col-span-7">
                 <p className="font-display text-2xl font-semibold text-[#FAF7F0]">
-                  Riya H Masih
+                  Avenue Star Realty — Building Tomorrow, Today
                 </p>
                 <p className="mt-1 text-xs font-medium tracking-[0.14em] text-[#C8A96A] uppercase">
-                  Principal Luxury &amp; Cross-Border Advisor
+                  Commercial &amp; Luxury Real Estate Advisory
                 </p>
                 <p className="mt-4 text-sm leading-relaxed text-[#FAF7F0]/82">
-                  Real estate acquisitions at the luxury tier demand more than property tours. Every
-                  mandate begins with micro-market price benchmarking, legal title scrutiny, and
-                  clear exit liquidity planning.
+                  Real estate acquisitions at the commercial and luxury tier demand more than
+                  property tours. Every mandate at our advisory desk begins with micro-market price
+                  benchmarking, legal title scrutiny, and clear exit liquidity planning.
                 </p>
               </div>
             </div>
 
             {/* 4 Pillars */}
             <div className="mt-8 grid grid-cols-1 gap-5 sm:grid-cols-2">
-              {WHY_RIYA_PILLARS.map((pillar) => (
+              {WHY_ASR_PILLARS.map((pillar) => (
                 <div
                   key={pillar.index}
                   className="border border-[#C8A96A]/20 bg-[#0B2B22]/70 p-5"
@@ -204,7 +204,7 @@ export function WhyInvestAndConsult({
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-[#0E2921]/78">
                 Share your mandate below to initiate a confidential one-on-one session directly
-                with Riya on WhatsApp ({DISPLAY_PHONE}).
+                with our advisory desk on WhatsApp ({DISPLAY_PHONE}).
               </p>
 
               {isSubmitted ? (
@@ -363,11 +363,14 @@ export function WhyInvestAndConsult({
                         }}
                         className="mt-2 min-h-[44px] w-full border border-[#0E2921]/25 bg-white px-3.5 py-2.5 text-sm text-[#07211A] focus:border-[#8C6D32] focus:outline-none"
                       >
-                        {PRIME_MARKETS.map((m) => (
-                          <option key={m.id} value={m.city}>
-                            {m.city}
-                          </option>
-                        ))}
+                        {PRIME_MARKETS.map((m) => {
+                          const optionValue = m.formValue ?? m.city;
+                          return (
+                            <option key={m.id} value={optionValue}>
+                              {optionValue}
+                            </option>
+                          );
+                        })}
                         <option value="Multi-City Portfolio">Multi-City Portfolio</option>
                       </select>
                     </div>
